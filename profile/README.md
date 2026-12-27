@@ -6,6 +6,8 @@ I’m Katheryn Koay. I build and evaluate applied AI systems, with a focus on do
 
 ## Featured project · Intelligent Résumé Parser
 
+[**Explore 120 saved Kaggle rankings**](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/ranking.html?source=kaggle) · Inspect the original Data Engineer results with document identifiers removed.
+
 **[Rank candidates by job title, skills, education and languages](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/ranking.html)** · Use fictional examples or select local PDFs. Files stay in your browser.
 
 [**Launch the interactive demo**](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/) &nbsp; · &nbsp; [Engineering case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/tree/main/projects/intelligent-resume-parser) &nbsp; · &nbsp; [30-second walkthrough](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/walkthrough.mp4)
