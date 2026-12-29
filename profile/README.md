@@ -2,7 +2,7 @@
 
 I’m [Katheryn Koay](https://github.com/KatherynKoay). I build and evaluate AI applications for document processing, semantic search and explainable ranking.
 
-## HireLens · Explainable résumé ranking
+## HireLens - Intelligent Resume Parser (NLP)
 
 **[Launch HireLens](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/hirelens/)** · [Engineering portfolio](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio) · [Case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/intelligent-resume-parser/case-study.md)
 
