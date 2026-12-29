@@ -1,21 +1,25 @@
 # Katheryn Koay AI Lab
 
-I’m Katheryn Koay. I build and evaluate applied AI systems, with a focus on document processing, semantic retrieval and explainable ranking.
+I’m [Katheryn Koay](https://github.com/KatherynKoay). I build and evaluate AI applications for document processing, semantic search and explainable ranking.
 
-**[Explore my engineering portfolio](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio)** · [GitHub profile](https://github.com/KatherynKoay)
+## HireLens · Explainable résumé ranking
 
-## Featured project · Intelligent Résumé Parser
+**[Launch HireLens](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/hirelens/)** · [Engineering portfolio](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio) · [Case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/intelligent-resume-parser/case-study.md)
 
-[**Explore 120 saved Kaggle rankings**](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/ranking.html?source=kaggle) · Inspect the original Data Engineer results with document identifiers removed.
+Why did a résumé with fewer skill points rank first? HireLens shows how skills, job title similarity, education and languages contribute to each score. Open a profile to check the evidence, compare candidates or download the original PDF.
 
-**[Rank candidates by job title, skills, education and languages](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/ranking.html)** · Use fictional examples or select local PDFs. Files stay in your browser.
+[![HireLens workspace with job requirements and ranked profiles](https://raw.githubusercontent.com/katherynkoay-ai-lab/ai-engineering-portfolio/main/projects/intelligent-resume-parser/workspace.png)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/hirelens/)
 
-[**Launch the interactive demo**](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/) &nbsp; · &nbsp; [Engineering case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/tree/main/projects/intelligent-resume-parser) &nbsp; · &nbsp; [30-second walkthrough](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/walkthrough.mp4)
+**Try it in a minute.** Rank the default Data Engineer batch. In **Advanced settings**, change skills from 40% to 50% and title similarity from 30% to 20%. Rank again to see the top two profiles switch places.
 
-What changes when a résumé describes the right work but omits the exact tools? Switch between **Skills only** and **Meaning only** to see two different profiles take the lead.
+### Engineering and evaluation
 
-[![Ranking lab showing the evidence behind a Data Engineer match](https://raw.githubusercontent.com/katherynkoay-ai-lab/ai-engineering-portfolio/main/docs/preview.png)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/)
+I developed HireLens from my MSc Artificial Intelligence thesis. The private Python application uses spaCy, Sentence Transformers and Streamlit. The public demo runs in the browser. Preset titles use precomputed similarities, and custom titles use MiniLM through ONNX Runtime.
 
-I developed the full application from my MSc Artificial Intelligence thesis using Python, spaCy, Sentence Transformers, Streamlit, FastAPI and Docker. The public demo uses fictional examples and requires no sign-in.
+- [Architecture](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/intelligent-resume-parser/architecture.md) shows how the browser ranks profiles without connecting to the private repository.
+- [Evaluation and benchmarks](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/intelligent-resume-parser/validation.md) compare keyword, semantic and hybrid retrieval across 24 industries. The contextual skill experiment runs separately from the live ranking logic.
+- [Automated checks](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/actions/workflows/hirelens.yml) verify model outputs, ranking consistency and dataset integrity.
 
-Hiring managers and technical reviewers can request a private code walkthrough through our recruiting conversation.
+The demo includes 2,484 original [Kaggle résumés](https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset/versions/1). HireLens ranks 2,483 readable documents. The PDFs may contain personal information. Scores measure relative text matches within a batch and do not predict job performance. [Data handling and limitations](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/intelligent-resume-parser/review.md)
+
+Hiring teams can request a private code walkthrough through our recruiting conversation.
