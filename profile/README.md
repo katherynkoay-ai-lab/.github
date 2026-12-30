@@ -32,7 +32,7 @@ PlateXtract locates number plates in vehicle images and reads the characters usi
 
 **[Launch PlateXtract](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)** · [Engineering portfolio](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio) · [Case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/case-study.md)
 
-[![PlateXtract detecting a fictional plate on a real Proton Saga and comparing two OCR readings](https://github.com/user-attachments/assets/663c2422-f6ec-469b-a090-93da4fefe471)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
+[![PlateXtract detecting a fictional plate on a real Proton Saga and comparing two OCR readings](https://github.com/user-attachments/assets/ea0beb75-a266-4d7a-a908-cd9c941c38a9)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
 
 **Try it in a minute.** Select **Blurred view** and compare **OpenCV** with **YOLO11n**. One misses the plate. The other finds it, but both OCR readers drop the same three digits. Enter your own transcription and select **Check answer** to see what they missed.
 
