@@ -32,11 +32,11 @@ PlateXtract locates number plates in vehicle images and reads the characters usi
 
 **[Launch PlateXtract](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)** · [Engineering portfolio](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio) · [Case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/case-study.md)
 
-[![PlateXtract workspace showing the detected plate and two OCR readings](https://github.com/user-attachments/assets/89982f81-5c4f-4a29-b4c5-fb33bc7a6974)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
+[![PlateXtract detecting a fictional plate on a real Proton Saga and comparing two OCR readings](https://github.com/user-attachments/assets/ae0935bc-168a-4cd2-b690-55616f01bed4)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
 
-**Try it in a minute.** Select **Blurred view** and compare **OpenCV** with **YOLO11n**. One misses the plate. The other finds it, but both OCR readers drop the same two digits. Enter your own transcription and select **Check answer** to see what they missed.
+**Try it in a minute.** Select **Blurred view** and compare **OpenCV** with **YOLO11n**. One misses the plate. The other finds it, but both OCR readers drop the same three digits. Enter your own transcription and select **Check answer** to see what they missed.
 
-The public demo uses precomputed results from three synthetic scenes. The recognition code, model weights and vehicle dataset stay private.
+The demo replays predictions for three views of [one Proton Saga photograph](https://commons.wikimedia.org/wiki/File%3AProton_Saga_%28saloon%29_%28first_generation%3B_first_facelift%29_%28rear%29%2C_Serdang.jpg) by Two hundred percent. The photo and its adaptations (fictional plates, cropping, resizing and blur) are available under [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). The recognition code, model weights and vehicle dataset stay private.
 
 ---
 
