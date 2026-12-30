@@ -1,6 +1,8 @@
 # Katheryn Koay AI Lab
 
-I’m [Katheryn Koay](https://github.com/KatherynKoay). I build and evaluate AI applications for document processing, semantic search and explainable ranking.
+I’m [Katheryn Koay](https://github.com/KatherynKoay). I build and evaluate AI applications for document processing, semantic search, explainable ranking and computer vision.
+
+**Interactive demos** · [HireLens](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/hirelens/) · [PlateXtract](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
 
 ## HireLens - Intelligent Resume Parser (NLP)
 
@@ -23,5 +25,17 @@ I developed HireLens from my MSc Artificial Intelligence thesis. The private Pyt
 - [Automated checks](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/actions/workflows/hirelens.yml) verify model outputs, ranking consistency and dataset integrity.
 
 The demo includes 2,484 original [Kaggle résumés](https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset/versions/1). HireLens ranks 2,483 readable documents. The PDFs may contain personal information. Scores measure relative text matches within a batch and do not predict job performance. [Data handling and limitations](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/intelligent-resume-parser/review.md)
+
+## PlateXtract - Number Plate Recognition (Computer Vision)
+
+PlateXtract locates number plates in vehicle images and reads the characters using optical character recognition (OCR). Compare OpenCV, HOG + SVM and YOLO11n on the same scene to see where detection and recognition can fail.
+
+**[Launch PlateXtract](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)** · [Engineering portfolio](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio) · [Case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/case-study.md)
+
+**Try it in a minute.** Select **Blurred view** and compare **OpenCV** with **YOLO11n**. One misses the plate. The other finds it, but both OCR readers drop the same two digits. Enter your own transcription and select **Check answer** to see what they missed.
+
+The public demo uses precomputed results from three synthetic scenes. The recognition code, model weights and vehicle dataset stay private.
+
+---
 
 Hiring teams can request a private code walkthrough through our recruiting conversation.
