@@ -34,9 +34,9 @@ PlateXtract locates number plates in vehicle images and reads the characters usi
 
 [![PlateXtract wide view with the original Proton Persona plate](https://raw.githubusercontent.com/katherynkoay-ai-lab/ai-engineering-portfolio/main/docs/platextract/vehicle-wide.jpg)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
 
-**Try it in a minute.** In **Wide view**, compare the second letter in the two readings with the photo. Switch to **Close-up** to see both readers agree. In **Blurred view**, type the SUV’s plate and select **Check answer**.
+**Try it in a minute.** In **Wide view**, compare the second letter in the two readings with the photo. In **Close-up**, decide whether the London taxi has a zero or an O. In **Blurred view**, type the Australian plate and select **Check answer**.
 
-The demo replays predictions on three different vehicles with their original plates. The SUV has simulated blur. [Photo credits and licenses](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/review.md) · Preview cropped and resized from [EurovisionNim’s Proton Persona](https://commons.wikimedia.org/wiki/File%3A2010-2013_Proton_Persona_%28CM%29_1.6_sedan%2C_Teksi_%282014-01-03%29.jpg) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The recognition code, model weights and vehicle dataset stay private.
+The demo replays predictions on vehicles from Malaysia, the United Kingdom and Australia. All retain their original plates. The Australian photo has simulated blur. [Photo credits and licenses](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/review.md) · Preview cropped and resized from [EurovisionNim’s Proton Persona](https://commons.wikimedia.org/wiki/File%3A2010-2013_Proton_Persona_%28CM%29_1.6_sedan%2C_Teksi_%282014-01-03%29.jpg) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The recognition code, model weights and vehicle dataset stay private.
 
 ---
 
