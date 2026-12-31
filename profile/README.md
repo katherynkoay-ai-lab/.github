@@ -32,11 +32,11 @@ PlateXtract locates number plates in vehicle images and reads the characters usi
 
 **[Launch PlateXtract](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)** · [Engineering portfolio](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio) · [Case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/case-study.md)
 
-[![PlateXtract detecting a fictional plate on a real Proton Saga and comparing two OCR readings](https://github.com/user-attachments/assets/ea0beb75-a266-4d7a-a908-cd9c941c38a9)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
+[![PlateXtract wide view with the original Proton Persona plate](https://raw.githubusercontent.com/katherynkoay-ai-lab/ai-engineering-portfolio/main/docs/platextract/vehicle-wide.jpg)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
 
-**Try it in a minute.** Select **Blurred view** and compare **OpenCV** with **YOLO11n**. One misses the plate. The other finds it, but both OCR readers drop the same three digits. Enter your own transcription and select **Check answer** to see what they missed.
+**Try it in a minute.** In **Wide view**, compare the second letter in the two readings with the photo. Switch to **Close-up** to see both readers agree. In **Blurred view**, type the SUV’s plate and select **Check answer**.
 
-The demo replays predictions for three views of [one Proton Saga photograph](https://commons.wikimedia.org/wiki/File%3AProton_Saga_%28saloon%29_%28first_generation%3B_first_facelift%29_%28rear%29%2C_Serdang.jpg) by Two hundred percent. The photo and its adaptations (fictional plates, cropping, resizing and blur) are available under [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). The recognition code, model weights and vehicle dataset stay private.
+The demo replays predictions on three different vehicles with their original plates. The SUV has simulated blur. [Photo credits and licenses](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/review.md) · Preview cropped and resized from [EurovisionNim’s Proton Persona](https://commons.wikimedia.org/wiki/File%3A2010-2013_Proton_Persona_%28CM%29_1.6_sedan%2C_Teksi_%282014-01-03%29.jpg) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The recognition code, model weights and vehicle dataset stay private.
 
 ---
 
