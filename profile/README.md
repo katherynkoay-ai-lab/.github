@@ -8,7 +8,7 @@ I’m [Katheryn Koay](https://github.com/KatherynKoay). I build and evaluate AI 
 
 HireLens aims to reduce time spent screening résumés, help recruiters compare candidates against the same job requirements and make shortlisting decisions easier to explain.
 
-**[Launch HireLens](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/hirelens/)** · [Engineering portfolio](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio) · [Case study](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/intelligent-resume-parser/case-study.md)
+**[Launch HireLens](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/hirelens/)** · [Project](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/intelligent-resume-parser/case-study.md)
 
 Why did a résumé with fewer skill points rank first? HireLens shows how skills, job title similarity, education and languages contribute to each score. Open a profile to check the evidence, compare candidates or download the original PDF.
 
