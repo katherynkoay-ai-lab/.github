@@ -21,17 +21,17 @@ The demo ranks 2,483 readable résumés from 2,484 original Kaggle PDFs across 2
 
 ## PlateXtract — Number Plate Recognition
 
-PlateXtract locates number plates in vehicle photos and compares OCR readings. Inspect the crop to see how a correct detection can still lead to a transcription error.
+PlateXtract uses YOLO11n to locate number plates and compares text from Tesseract, a PyTorch character classifier and PaddleOCR. Reviewers can inspect the crop, correct uncertain characters and export their work as CSV or JSON.
 
 **[Try PlateXtract](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)** · [Architecture](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/architecture.md) · [Validation](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/validation.md) · [Data and privacy](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/review.md)
 
-**Try it** — Select **Blurred view** and compare the predicted text with the plate crop. Enter your reading and select **Check answer**.
+**Try it** — Select **Blurred view**, then **Zoom crop**. Open **Compare OCR readings** to inspect the disagreement. Edit **Your transcription** and select **Check answer**.
 
-[![PlateXtract wide view with the original Proton Persona plate](https://raw.githubusercontent.com/katherynkoay-ai-lab/ai-engineering-portfolio/main/docs/platextract/vehicle-wide.jpg)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
+[![PlateXtract dashboard showing the Malaysian taxi, YOLO11n detection box, enlarged plate and editable transcription](https://github.com/user-attachments/assets/576c269a-0cca-401c-a35f-e7af26cb1026)](https://katherynkoay-ai-lab.github.io/ai-engineering-portfolio/platextract/)
 
 The demo replays saved predictions on licensed vehicle photos from Malaysia, the UK and Australia. The Australian image has simulated blur. The private app runs live inference on uploads.
 
-Preview cropped and resized from [EurovisionNim’s Proton Persona](https://commons.wikimedia.org/wiki/File%3A2010-2013_Proton_Persona_%28CM%29_1.6_sedan%2C_Teksi_%282014-01-03%29.jpg) under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+[Photo credits and licences](https://github.com/katherynkoay-ai-lab/ai-engineering-portfolio/blob/main/projects/platextract/review.md) · Cropped and resized images by EurovisionNim and Unisouth (CC BY-SA 3.0) and Jeremy (CC BY 2.0, simulated blur).
 
 ---
 
